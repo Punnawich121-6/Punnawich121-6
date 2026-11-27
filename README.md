@@ -1,13 +1,13 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:3B82F6,100:14B8A6&height=220&section=header&text=Punnawich%20Saengsuriyakard&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Full-stack%20%26%20Mobile%20Developer%20%E2%80%A2%20Computer%20Engineering%20%40%20KKU&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:3B82F6,100:14B8A6&height=220&section=header&text=Punnawich%20Saengsuriyakard&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Robotics%20Software%20%E2%80%A2%20Full-stack%20%E2%80%A2%20Mobile&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Punnawich121-6">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Computer+Engineering+Student+%40+KKU;Full-stack+%26+Mobile+Developer;Flutter+%E2%80%A2+Next.js+%E2%80%A2+Node.js;Building+AI-powered+products;From+mobile+apps+to+IoT+robots" />
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=620&lines=Computer+Engineering+Student+%40+KKU;Full-stack+%26+Mobile+Developer;Flutter+%E2%80%A2+Next.js+%E2%80%A2+Node.js;Building+AI-powered+products;From+mobile+apps+to+IoT+robots" alt="Typing intro" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Aspiring+Software+Engineer;Software+Robotics+Engineer;Full-stack+Developer;Mobile+Developer+%28Flutter%29;Computer+Engineering+%40+KKU" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=620&lines=Aspiring+Software+Engineer;Software+Robotics+Engineer;Full-stack+Developer;Mobile+Developer+%28Flutter%29;Computer+Engineering+%40+KKU" alt="Typing intro" />
     </picture>
   </a>
 </p>
@@ -26,16 +26,51 @@
 const punnawich = {
   location:   "Khon Kaen, Thailand 🇹🇭",
   education:  "Computer Engineering @ Khon Kaen University",
-  role:       "Full-stack & Mobile Developer",
+  careerGoals: [
+    "Software Engineer",
+    "Software Robotics Engineer",
+    "Full-stack Developer",
+    "Mobile Developer",
+  ],
   stack: {
-    mobile:   ["Flutter", "Dart"],
+    mobile:   ["Flutter", "Dart", "Firebase"],
     frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    backend:  ["Node.js", "Express", "MySQL", "PostgreSQL", "Firebase"],
+    backend:  ["Node.js", "Express", "MySQL", "PostgreSQL"],
+    robotics: ["Python", "MQTT", "Three.js", "LiDAR simulation", "Digital twins"],
   },
-  interests:  ["AI-powered products", "IoT", "Robotics"],
+  exploring:  ["ROS 2", "Robot perception & control"],
   building:   "Contexta — an AI coach for speaking English in real-life contexts",
 };
 ```
+
+## 🎯 What I Do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 Software Engineering</h3>
+      <p>Designing and building complete systems end to end, from architecture and data models to APIs, apps, and deployment.</p>
+      <sub>📂 <a href="https://github.com/Punnawich121-6/my-app">Zest &amp; Savory</a> · Contexta</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Robotics Software</h3>
+      <p>Software for robots: 3D digital twins, simulated LiDAR mapping, drive control, and real-time telemetry over MQTT.</p>
+      <sub>📂 <a href="https://github.com/Punnawich121-6/Tesa-Iot">FireBot</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Full-stack Development</h3>
+      <p>Web apps and REST APIs with Next.js, React, Node.js, Express, and SQL databases, including real-time features with Socket.IO.</p>
+      <sub>📂 <a href="https://github.com/Punnawich121-6/Gamex-0">XO Game</a> · <a href="https://github.com/Punnawich121-6/snake-eat-apple-main">Snake Multiplayer</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Mobile Development</h3>
+      <p>Cross-platform apps for iOS, Android, and web with Flutter and Firebase, from phone OTP sign-in to live order tracking and real-time order alerts.</p>
+      <sub>📂 <a href="https://github.com/Punnawich121-6/my-app">Customer, Merchant &amp; Rider apps</a></sub>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:14B8A6&height=3&section=header" width="100%" alt="" />
 
@@ -46,6 +81,12 @@ const punnawich = {
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dart,flutter,ts,js,react,nextjs,tailwind,html,css,threejs,nodejs,express,mysql,postgres,firebase,supabase,py,java,git,github,vercel,vscode&perline=11&theme=dark" />
     <img src="https://skillicons.dev/icons?i=dart,flutter,ts,js,react,nextjs,tailwind,html,css,threejs,nodejs,express,mysql,postgres,firebase,supabase,py,java,git,github,vercel,vscode&perline=11&theme=light" alt="Tech stack" />
   </picture>
+</p>
+
+<p align="center">
+  <b>Currently exploring</b><br/>
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/Robot_Perception-7C3AED?style=for-the-badge&logo=opencv&logoColor=white" alt="Robot perception" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:14B8A6&height=3&section=header" width="100%" alt="" />
