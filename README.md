@@ -22,26 +22,15 @@
 
 ## 👨‍💻 About Me
 
-```ts
-const punnawich = {
-  location:   "Khon Kaen, Thailand 🇹🇭",
-  education:  "Computer Engineering @ Khon Kaen University",
-  careerGoals: [
-    "Software Engineer",
-    "Software Robotics Engineer",
-    "Full-stack Developer",
-    "Mobile Developer",
-  ],
-  stack: {
-    mobile:   ["Flutter", "Dart", "Firebase"],
-    frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    backend:  ["Node.js", "Express", "MySQL", "PostgreSQL"],
-    robotics: ["Python", "MQTT", "Three.js", "LiDAR simulation", "Digital twins"],
-  },
-  exploring:  ["ROS 2", "Robot perception & control"],
-  building:   "Contexta — an AI coach for speaking English in real-life contexts",
-};
-```
+- 🎓 Computer Engineering student at **Khon Kaen University**, Thailand
+- 🎯 Aiming to become a **Software Engineer**, **Software Robotics Engineer**, **Full-stack Developer**, and **Mobile Developer**
+- 📱 Building cross-platform mobile apps with **Flutter** and **Firebase**
+- 🌐 Building web apps and APIs with **Next.js**, **React**, **Node.js**, and **Express**
+- 🤖 Developing robot software: 3D digital twins, LiDAR simulation, and MQTT telemetry
+- 🔭 Currently building **Contexta**, an AI coach for speaking English in real-life contexts
+- 🌱 Exploring **ROS 2** and robot perception & control
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:14B8A6&height=3&section=header" width="100%" alt="" />
 
 ## 🎯 What I Do
 
